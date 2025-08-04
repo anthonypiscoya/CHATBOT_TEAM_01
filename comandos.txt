@@ -1,0 +1,9 @@
+npm init --y
+npm i baileys
+npm install qrcode-terminal
+npm install link-preview-js
+npm i sharp  o (npm i jimp)
+---------------------------------
+npm init --y
+npm i baileys qrcode-terminal link-preview-js sharp
+

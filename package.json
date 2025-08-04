@@ -1,0 +1,20 @@
+{
+  "name": "chatbot1-menu-opciones-master",
+  "version": "1.0.0",
+  "main": "plantilla-base-baileys.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "baileys": "^6.7.18",
+    "express": "^5.1.0",
+    "link-preview-js": "^3.1.0",
+    "qrcode": "^1.5.4",
+    "qrcode-terminal": "^0.12.0",
+    "sharp": "^0.32.6"
+  }
+}
